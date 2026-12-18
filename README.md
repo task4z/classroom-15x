@@ -63,3 +63,12 @@ To utilize these resources, simply navigate to the hosted GitHub Pages URL:
 For real-time updates on resource availability, module rotations, or technical support, please refer to our internal community communication channels (Discord).
 
 > **Disclaimer**: This project is intended for educational and testing purposes only. All resources are provided as is for browser compatibility research.
+
+## License & Attribution
+
+This project includes code derived from **[GUST](https://github.com/nautilus-os/GUST)** by **Nautilus Labs** (`nautilus-os/GUST`), which is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+
+In accordance with GNU AGPLv3 (§4, §5, §13):
+- This repository retains the GNU AGPLv3 `LICENSE`.
+- Original authorship by Nautilus Labs is credited above.
+- Any modifications or hosted versions must remain under GNU AGPLv3 with corresponding source available.
